@@ -7,4 +7,6 @@ export interface Job {
     opportunityType: 'INTERNSHIP' | 'JUNIOR'
     publishedAt: string
     applicationUrl: string 
+    description: string
+    requirements: string[]
 }

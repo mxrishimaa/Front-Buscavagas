@@ -10,6 +10,12 @@ export const developmentJobs: Job[] = [
     opportunityType: 'JUNIOR',
     publishedAt: '2026-12-20',
     applicationUrl: '#',
+    description: 'Oportunidade para desenvolvedor Java júnior, com participação no desenvolvimento e manutenção de aplicações.',
+    requirements: [
+    'Conhecimento básico em Java',
+    'Lógica de programação',
+    'Conhecimento em Git',
+    ]
   },
   {
     id: 'dev-002',
@@ -20,6 +26,11 @@ export const developmentJobs: Job[] = [
     opportunityType: 'INTERNSHIP',
     publishedAt: '2026-12-22',
     applicationUrl: '#',
+    description: 'Oportunidade de adentrar o mercado de trabalho em tecnologia, venha se tornar parte do nosso time de estagiários',
+    requirements: [
+        'Lógica de programação',
+        'Conhecimento básico em uma linguagem de programação'
+    ]
   },
   {
     id: 'dev-003',
@@ -30,5 +41,11 @@ export const developmentJobs: Job[] = [
     opportunityType: 'JUNIOR',
     publishedAt: '2026-12-24',
     applicationUrl: '#',
+    description: 'Oportunidade para desenvolver seu Frontend, participação no desenvolvimento e manutenção da visualização do front de aplicações.',
+    requirements: [
+        'Conhecimento em HTML, CSS, JS',
+        'Conhecimento em algum framework web',
+        'Desejável conhecimento em React'
+    ]
   },
 ]
