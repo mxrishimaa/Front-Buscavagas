@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, type SubmitEvent } from "react";
 import { useNavigate } from "react-router-dom"; 
 import { Search } from "lucide-react";
 
@@ -6,14 +6,14 @@ function SearchBar() {
     const [search, setSearch] = useState('')
     const navigate = useNavigate()
 
-    function handleSearch(event: React.FormEvent<HTMLFormElement>) {
+    function handleSearch(event: SubmitEvent<HTMLFormElement>) {
         event.preventDefault()
 
         const searchTerm = search.trim()
 
         if (!searchTerm) return
 
-        navigate(`/vagas$search=${encodeURIComponent(searchTerm)}`)
+        navigate(`/vagas?search=${encodeURIComponent(searchTerm)}`)
     }
     
     return (
@@ -28,9 +28,7 @@ function SearchBar() {
             type="submit"
             className="flex items-center gap-2 rounded-lg bg-blue-600 px-5 py-3 font-semibold text-white transition hover:bg-blue-700"
             >
-                <Search size={18}>
-                    Buscar
-                </Search>
+                <Search size={18}/>Buscar
             </button>
         </form>
 
